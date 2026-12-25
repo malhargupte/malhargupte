@@ -35,7 +35,7 @@ I've been very active in the CNCG and AWS communities in India, helping with eve
   </tr>
 </table>
 
-### Projects I'm into
+### Projects I like and want to contribute to
 
 <table>
   <tr>
@@ -46,8 +46,6 @@ I've been very active in the CNCG and AWS communities in India, helping with eve
     <td align="center" width="130"><a href="https://github.com/Project-HAMi/HAMi"><img src="https://raw.githubusercontent.com/malhargupte/malhargupte/main/assets/hami.svg" height="52" alt="HAMi logo"></a><br><br><a href="https://github.com/Project-HAMi/HAMi">HAMi</a></td>
   </tr>
 </table>
-
-I started exploring OpenEverest and CloudNativePG recently, and I've really liked going through their docs, blogs and talks.
 
 ### Community
 
