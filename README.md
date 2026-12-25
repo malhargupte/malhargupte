@@ -1,22 +1,30 @@
 ## Malhar Gupte
 
-AI Data Engineer in Vadodara, India.
+AI Platform Engineer
 
-I like the place where AI, DevOps, platforms and infra meet. At work that means building AI and data platforms, and looking after the infra and security under them.
+I like the place where AI, DevOps, platforms and infra meet. At work that means building AI platforms, and looking after the infra and security under them.
 
-Communities got me into open source. I volunteered at events first, then helped start a Databricks user group in my city. Now I'm moving into code, starting with [OpenEverest](https://github.com/openeverest/openeverest), which runs databases and AI workloads on Kubernetes.
+Communities got me into open source. I volunteered at events first, then helped start a Databricks User Group in Vadodara. Now I'm moving into code.
+
+### Projects I'm into
+
+- [Agent Substrate](https://github.com/agent-substrate/substrate): sandboxes for running AI agents on Kubernetes
+- [HAMi](https://github.com/Project-HAMi/HAMi): sharing GPUs between workloads on Kubernetes
+- [OpenEverest](https://github.com/openeverest/openeverest): one place to run databases and AI workloads on Kubernetes
+- [CloudNativePG](https://github.com/cloudnative-pg/cloudnative-pg): Postgres on Kubernetes
+- [Apache Airflow](https://github.com/apache/airflow): data pipelines, written in Python
 
 ### Community
 
 **Organising**
 
-- [Vadodara Databricks User Group](https://usergroups.databricks.com/vadodara-databricks-user-group/). Our first session was on building GenAI apps with MLflow.
+- [Vadodara Databricks User Group](https://usergroups.databricks.com/vadodara-databricks-user-group/)
 
 **Volunteering**
 
 - [KCD Gujarat 2026](https://www.kcdgujarat.com/): wrote social media captions and sent them in as pull requests · [credential](https://credentials.certdirectory.io/verify/CRD-34FUDPYC)
 - [AWS Community Day Vadodara 2026](https://acd26.awsugvad.in/)
-- [AWS Community Day Vadodara 2025](https://konfhub.com/acdbdq25)
+- AWS Community Day Vadodara 2025
 
 ### Talk
 
@@ -46,9 +54,8 @@ MEETUP PAGE: replace "AWS User Group Vadodara" in the talk with
 
 - [CERTIFICATION NAME](CREDENTIAL PAGE LINK), MONTH YEAR
 
-### Code
-
-- **OpenEverest:** [my pull requests](https://github.com/search?q=org%3Aopeneverest+author%3Amalhargupte&type=pullrequests)
+YOUR PULL REQUESTS: once you have one, add this to the end of that project's line
+ · [my pull requests](https://github.com/OWNER/REPO/pulls?q=author%3Amalhargupte)
 
 [LinkedIn](LINK)
 -->
