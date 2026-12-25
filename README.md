@@ -6,10 +6,18 @@ i love working where AI, devops, platforms and infra meet. at work it's mostly A
 
 i've been very active in the CNCG and AWS communities in india, helping with local meetups to flagships like KCD and ACD. that's what got me interested in open source. this quarter i started shifting gears to technical contributions, beginning with apache airflow.
 
-### airflow
+### blogs
 
-1. blogs: [airflow fundamentals](https://medium.com/apache-airflow/airflow-is-fundamentally-broken-thats-exactly-why-it-works-b6c8e5375720) & [statefulness of dags](https://medium.com/apache-airflow/your-dag-has-the-memory-of-a-goldfish-heres-where-airflow-keeps-its-notes-40adaf8d2096)
-2. talk at AWS user group vadodara: [meetup link](https://www.meetup.com/aws-community-vadodara/events/317734889/) & [code](https://github.com/malhargupte/AWS-Vadodara-Meetup-Airflow-Setup)
+| blog | what it's about |
+|---|---|
+| [airflow is fundamentally broken. that's exactly why it works](https://medium.com/apache-airflow/airflow-is-fundamentally-broken-thats-exactly-why-it-works-b6c8e5375720) | airflow fundamentals |
+| [your dag has the memory of a goldfish](https://medium.com/apache-airflow/your-dag-has-the-memory-of-a-goldfish-heres-where-airflow-keeps-its-notes-40adaf8d2096) | statefulness of dags, and where airflow keeps its notes |
+
+### talks
+
+| talk | where | links |
+|---|---|---|
+| airflow: connecting the pieces of a data pipeline | AWS user group vadodara, dec 2026 | [meetup](https://www.meetup.com/aws-community-vadodara/events/317734889/) & [code](https://github.com/malhargupte/AWS-Vadodara-Meetup-Airflow-Setup) |
 
 ### projects i'm into
 
