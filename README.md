@@ -8,16 +8,32 @@ i've been very active in the CNCG and AWS communities in india, helping with loc
 
 ### blogs
 
-| stack | blogs |
-|---|---|
-| **airflow** | [airflow is fundamentally broken. that's exactly why it works](https://medium.com/apache-airflow/airflow-is-fundamentally-broken-thats-exactly-why-it-works-b6c8e5375720) |
-| | [your dag has the memory of a goldfish](https://medium.com/apache-airflow/your-dag-has-the-memory-of-a-goldfish-heres-where-airflow-keeps-its-notes-40adaf8d2096) |
+<table>
+  <tr>
+    <th>stack</th>
+    <th>blogs</th>
+  </tr>
+  <tr>
+    <td rowspan="2" align="center"><b>airflow</b></td>
+    <td>1. <a href="https://medium.com/apache-airflow/airflow-is-fundamentally-broken-thats-exactly-why-it-works-b6c8e5375720">airflow is fundamentally broken. that's exactly why it works</a></td>
+  </tr>
+  <tr>
+    <td>2. <a href="https://medium.com/apache-airflow/your-dag-has-the-memory-of-a-goldfish-heres-where-airflow-keeps-its-notes-40adaf8d2096">your dag has the memory of a goldfish</a></td>
+  </tr>
+</table>
 
 ### talks
 
-| stack | talks |
-|---|---|
-| **airflow** | [connecting the pieces of a data pipeline](https://www.meetup.com/aws-community-vadodara/events/317734889/) at AWS user group vadodara ([code](https://github.com/malhargupte/AWS-Vadodara-Meetup-Airflow-Setup)) |
+<table>
+  <tr>
+    <th>stack</th>
+    <th>talks</th>
+  </tr>
+  <tr>
+    <td align="center"><b>airflow</b></td>
+    <td>1. <a href="https://www.meetup.com/aws-community-vadodara/events/317734889/">connecting the pieces of a data pipeline</a> at AWS user group vadodara (<a href="https://github.com/malhargupte/AWS-Vadodara-Meetup-Airflow-Setup">code</a>)</td>
+  </tr>
+</table>
 
 ### projects i'm into
 
