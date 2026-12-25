@@ -70,4 +70,4 @@ I've been very active in the CNCG and AWS communities in India, helping with eve
   </tr>
 </table>
 
-Growing cloud native together!
+Always up for good coffee and a good conversation. Feel free to say hi.
