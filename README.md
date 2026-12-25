@@ -4,7 +4,7 @@ AI Platform Engineer from India, and a final-year undergrad. I've worked in data
 
 I love working where AI, DevOps, platforms and infra meet. At work, it's mostly AI and platform, plus the infra and security side of it.
 
-I've been very active in the CNCG and AWS communities in India, helping with everything from local meetups to flagships like KCD and ACD. That's what got me interested in open source. This quarter, I started shifting gears to technical contributions, beginning with Apache Airflow.
+I've been very active in the CNCG and AWS communities in India, helping with everything from local meetups to flagships like KCD and ACD. That's what got me interested in open source. This quarter, I started shifting gears to the technical side, beginning with blogs and a talk on Apache Airflow.
 
 ### Blogs
 
