@@ -1,10 +1,5 @@
 ## hey, i'm malhar
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/malhargupte/malhargupte/main/assets/dag-dark.svg">
-  <img src="https://raw.githubusercontent.com/malhargupte/malhargupte/main/assets/dag-light.svg" width="100%" alt="a dag of my journey: communities, then blogs and talks, all done. open source is running.">
-</picture>
-
 AI platform engineer from india, and a final-year undergrad. i've worked in data before this too.
 
 i love working where AI, devops, platforms and infra meet. at work it's mostly AI and platform, plus the infra + security side of it.
